@@ -1,0 +1,103 @@
+{
+  "documents": {
+    "doc_opd_jan": {
+      "doc_id": "doc_opd_jan",
+      "filename": "OPD_Consultation_Jan2026.pdf",
+      "source_type": "doctor_authored",
+      "document_date": "12/01/2026",
+      "pages": [
+        {
+          "page": 1,
+          "low_confidence": false,
+          "full_text": "OUTPATIENT CLINIC NOTE - Date: 12/01/2026\nPatient diagnosed with HTN and T2DM since 10/06/2023. Denies bronchial asthma. Father had CAD.\nAllergies: Penicillin (skin rash).\nRx:\n1. Tab. Telma 40 mg OD oral\n2. Tab. Glycomet 500 mg BD oral\n3. Tab. Atorva 10 mg HS oral\nAssessment: ?pneumonia ruled out after chest exam."
+        }
+      ]
+    },
+    "doc_lab_feb": {
+      "doc_id": "doc_lab_feb",
+      "filename": "Pathology_Report_Feb2026.pdf",
+      "source_type": "lab_report",
+      "document_date": "20/02/2026",
+      "pages": [
+        {
+          "page": 1,
+          "low_confidence": false,
+          "full_text": "DIAGNOSTIC LAB REPORT - Sample Date: 20/02/2026\nHbA1c: 8.4 %\nFBS: 168 mg/dL\nSr. Creatinine: 1.5 mg/dL\nHemoglobin: 11.8 g/dL"
+        }
+      ]
+    },
+    "doc_fu_mar": {
+      "doc_id": "doc_fu_mar",
+      "filename": "FollowUp_Note_Mar2026.pdf",
+      "source_type": "doctor_authored",
+      "document_date": "15/03/2026",
+      "pages": [
+        {
+          "page": 1,
+          "low_confidence": false,
+          "full_text": "FOLLOW-UP VISIT - 15/03/2026\nBP remains elevated. Increased Telmisartan to 80 mg OD.\nStopped Tab. Atorva 10 mg.\nContinue Metformin 500 mg BD."
+        }
+      ]
+    },
+    "doc_pt_upload": {
+      "doc_id": "doc_pt_upload",
+      "filename": "Patient_Home_Med_List.jpg",
+      "source_type": "patient_uploaded_unverified",
+      "document_date": "18/03/2026",
+      "pages": [
+        {
+          "page": 1,
+          "low_confidence": true,
+          "full_text": "Patient reports taking at home:\nTelma 40 mg once daily and Dolo 650 mg SOS."
+        }
+      ]
+    }
+  },
+  "chunks": {
+    "doc_opd_jan_p1_c0": {
+      "chunk_id": "doc_opd_jan_p1_c0",
+      "doc_id": "doc_opd_jan",
+      "page": 1,
+      "start": 0,
+      "end": 183,
+      "text": "OUTPATIENT CLINIC NOTE - Date: 12/01/2026\nPatient diagnosed with HTN and T2DM since 10/06/2023. Denies bronchial asthma. Father had CAD.\nAllergies: Penicillin (skin rash).\nRx:\n1. Tab.",
+      "source_type": "doctor_authored"
+    },
+    "doc_opd_jan_p1_c1": {
+      "chunk_id": "doc_opd_jan_p1_c1",
+      "doc_id": "doc_opd_jan",
+      "page": 1,
+      "start": 184,
+      "end": 315,
+      "text": "Telma 40 mg OD oral\n2. Tab. Glycomet 500 mg BD oral\n3. Tab. Atorva 10 mg HS oral\nAssessment: ?pneumonia ruled out after chest exam.",
+      "source_type": "doctor_authored"
+    },
+    "doc_lab_feb_p1_c0": {
+      "chunk_id": "doc_lab_feb_p1_c0",
+      "doc_id": "doc_lab_feb",
+      "page": 1,
+      "start": 0,
+      "end": 123,
+      "text": "DIAGNOSTIC LAB REPORT - Sample Date: 20/02/2026\nHbA1c: 8.4 %\nFBS: 168 mg/dL\nSr. Creatinine: 1.5 mg/dL\nHemoglobin: 11.8 g/dL",
+      "source_type": "lab_report"
+    },
+    "doc_fu_mar_p1_c0": {
+      "chunk_id": "doc_fu_mar_p1_c0",
+      "doc_id": "doc_fu_mar",
+      "page": 1,
+      "start": 0,
+      "end": 141,
+      "text": "FOLLOW-UP VISIT - 15/03/2026\nBP remains elevated. Increased Telmisartan to 80 mg OD.\nStopped Tab. Atorva 10 mg.\nContinue Metformin 500 mg BD.",
+      "source_type": "doctor_authored"
+    },
+    "doc_pt_upload_p1_c0": {
+      "chunk_id": "doc_pt_upload_p1_c0",
+      "doc_id": "doc_pt_upload",
+      "page": 1,
+      "start": 0,
+      "end": 75,
+      "text": "Patient reports taking at home:\nTelma 40 mg once daily and Dolo 650 mg SOS.",
+      "source_type": "patient_uploaded_unverified"
+    }
+  }
+}
